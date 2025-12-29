@@ -1,0 +1,353 @@
+{
+  "sessionId": "1766976006774-z5pvbt3ne",
+  "startTime": "2025-12-29T03:15:22.342Z",
+  "lastUpdate": "2025-12-29T03:18:22.338Z",
+  "logs": [
+    {
+      "timestamp": "2025-12-29T02:40:06.774Z",
+      "level": "log",
+      "messages": [
+        "%c🚀 Console MCP Client 已启用",
+        "color: #4CAF50; font-weight: bold; font-size: 14px;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "%c日志将自动发送到 MCP 服务器，你可以在 AI 聊天窗口随时查看",
+        "color: #666; font-size: 12px;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "\n"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "%c🚀 Console MCP Client 已启用",
+        "color: #2196F3; font-weight: bold; font-size: 14px;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "%c📡 日志将自动发送到 MCP 服务器",
+        "color: #666; font-size: 12px;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "%c💡 在 AI 聊天窗口运行 /get-logs 查看日志",
+        "color: #4CAF50; font-size: 12px;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "\n"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "%c可用命令:",
+        "color: #666; font-size: 12px;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "%c  • sendConsoleLogs()  - 立即发送日志",
+        "color: #666; font-size: 12px; font-family: monospace;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "%c  • clearConsoleLogs() - 清空本地日志",
+        "color: #666; font-size: 12px; font-family: monospace;"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "\n"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.775Z",
+      "level": "log",
+      "messages": [
+        "🚀 应用已启动"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.776Z",
+      "level": "info",
+      "messages": [
+        "当前时间:",
+        "2025/12/29 10:40:06"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.776Z",
+      "level": "log",
+      "messages": [
+        "🎯 测试页面已加载"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:06.776Z",
+      "level": "info",
+      "messages": [
+        "当前环境:",
+        "production"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:07.061Z",
+      "level": "debug",
+      "messages": [
+        "[initMessageListener]  --- receive contentScriptInitDone ---"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:07.061Z",
+      "level": "debug",
+      "messages": [
+        "[postMessageToContentScript]",
+        {
+          "type": "contentscriptFunctionCall",
+          "moduleName": "multichainWallet",
+          "funcName": "getExtensionInfo",
+          "args": [],
+          "callFrom": "inPage",
+          "messageId": "-rCEjpbyD5FyvArPxfcl0"
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:07.086Z",
+      "level": "debug",
+      "messages": [
+        "[initMessageListener]  --- receive contentscript message ---",
+        {
+          "type": "functionCallResult",
+          "returnValue": {
+            "extensionId": "354faec3-9bb0-4ac2-8881-c3c12e515a74",
+            "version": "1.5.1",
+            "walletLocked": true,
+            "autoSignEnabled": false
+          },
+          "target": "inPage",
+          "messageId": "-rCEjpbyD5FyvArPxfcl0",
+          "__wallet_sent_from_content_script_msg__": true
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:14.655Z",
+      "level": "log",
+      "messages": [
+        "👆 按钮被点击"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:14.657Z",
+      "level": "log",
+      "messages": [
+        "📊 计数器更新:",
+        1
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:15.855Z",
+      "level": "log",
+      "messages": [
+        "👆 按钮被点击"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:15.856Z",
+      "level": "log",
+      "messages": [
+        "📊 计数器更新:",
+        2
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:16.917Z",
+      "level": "log",
+      "messages": [
+        "👆 按钮被点击"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:16.918Z",
+      "level": "log",
+      "messages": [
+        "📊 计数器更新:",
+        3
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:20.354Z",
+      "level": "error",
+      "messages": [
+        "💥 手动触发错误",
+        {
+          "timestamp": "2025-12-29T02:40:20.353Z",
+          "userAction": "click-error-button",
+          "count": 3
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs",
+      "stack": "Error\n    at console.error (http://localhost:3000/_next/static/chunks/app/layout-392d7a8031a33e62.js:1:723)\n    at onClick (http://localhost:3000/_next/static/chunks/app/test-logs/page-6bf7b39cc75b8e53.js:1:2643)\n    at Object.a_ (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:72144)\n    at aR (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:72298)\n    at http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139237\n    at sF (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139336)\n    at sM (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139750)\n    at http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:145893\n    at o4 (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:93333)\n    at iV (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:122698)"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:20.355Z",
+      "level": "error",
+      "messages": [
+        "捕获到错误:",
+        {
+          "type": "Error",
+          "message": "这是一个测试错误，用于触发堆栈跟踪",
+          "stack": "Error: 这是一个测试错误，用于触发堆栈跟踪\n    at onClick (http://localhost:3000/_next/static/chunks/app/test-logs/page-6bf7b39cc75b8e53.js:1:2759)\n    at Object.a_ (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:72144)\n    at aR (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:72298)\n    at http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139237\n    at sF (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139336)\n    at sM (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139750)\n    at http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:145893\n    at o4 (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:93333)\n    at iV (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:122698)\n    at sU (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:141058)",
+          "name": "Error"
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs",
+      "stack": "Error\n    at console.error (http://localhost:3000/_next/static/chunks/app/layout-392d7a8031a33e62.js:1:723)\n    at onClick (http://localhost:3000/_next/static/chunks/app/test-logs/page-6bf7b39cc75b8e53.js:1:2803)\n    at Object.a_ (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:72144)\n    at aR (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:72298)\n    at http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139237\n    at sF (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139336)\n    at sM (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:139750)\n    at http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:145893\n    at o4 (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:93333)\n    at iV (http://localhost:3000/_next/static/chunks/fd9d1056-9f91b5e418130764.js:1:122698)"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:22.861Z",
+      "level": "warn",
+      "messages": [
+        "⚠️ 这是一个警告消息",
+        {
+          "level": "warning",
+          "message": "某些功能可能无法正常工作"
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:24.188Z",
+      "level": "info",
+      "messages": [
+        "ℹ️ 系统信息:",
+        {
+          "screen": "1920x1080",
+          "viewport": "1920x919",
+          "language": "zh-CN"
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:25.095Z",
+      "level": "debug",
+      "messages": [
+        "🐛 调试信息:",
+        {
+          "state": {
+            "count": 3,
+            "hasData": false
+          },
+          "timestamp": 1766976025095,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:28.488Z",
+      "level": "log",
+      "messages": [
+        "🌐 开始获取数据..."
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    },
+    {
+      "timestamp": "2025-12-29T02:40:29.237Z",
+      "level": "log",
+      "messages": [
+        "✅ 数据获取成功:",
+        {
+          "total": 83,
+          "count": 83
+        }
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "url": "http://localhost:3000/test-logs"
+    }
+  ]
+}
